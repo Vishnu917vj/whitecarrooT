@@ -48,7 +48,7 @@ export default function AuthCallback() {
       localStorage.removeItem('registerData')
 
       // 6. Redirect
-      router.push(`/${form.slug}/edit`)
+      router.push(`/${form.slug}/admin`)
     }
 
     handleAuth()
