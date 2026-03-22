@@ -92,6 +92,7 @@ git clone https://github.com/Vishnu917vj/whitecarrooT.git
 cd whitecarrooT
 npm install
 
+```
 ### Setup environment variables
 
 NEXT_PUBLIC_SUPABASE_URL=your_supabase_url
@@ -158,3 +159,9 @@ add column is_published boolean default false;
 
 ### run the app with command 
 npm run dev
+
+## github : https://github.com/Vishnu917vj/whitecarrooT
+
+## deployed site : https://whitecarroo-t.vercel.app/  [currently ratelimit exceeded ]
+
+## video : https://drive.google.com/file/d/1-D_-7vcEIJGJOS9klVs4WQBT9lerqnlN/view?usp=sharing
