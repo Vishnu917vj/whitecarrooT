@@ -20,7 +20,7 @@ export default function RegisterPage() {
 
     try {
       localStorage.setItem('registerData', JSON.stringify(form))
-      const redirectTo = process.env.NEXT_PUBLIC_SUPABASE_REDIRECT_URL || `${window.location.origin}/auth/callback`
+         const redirectTo = `${process.env.NEXT_PUBLIC_SUPABASE_REDIRECT_URL}/auth/callback` || `${window.location.origin}/auth/callback`
 
       const { error } = await supabase.auth.signInWithOtp({
         email: form.email,
