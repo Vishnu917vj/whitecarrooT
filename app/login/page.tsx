@@ -12,10 +12,12 @@ export default function LoginPage() {
     e.preventDefault()
     setLoading(true)
 
+    const redirectTo = process.env.NEXT_PUBLIC_SUPABASE_REDIRECT_URL || `${window.location.origin}/auth/callback`
+
 const { error } = await supabase.auth.signInWithOtp({
   email,
   options: {
-    emailRedirectTo: `${window.location.origin}/auth/callback`
+    emailRedirectTo: redirectTo
   }
 })
 
